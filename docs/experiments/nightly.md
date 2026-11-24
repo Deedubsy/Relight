@@ -1,7 +1,7 @@
-<!-- source_commit: d77c30c452fb0aad59abfd57a3593ff9311c82e4; config_hash: b95922d2; config: {"kind":"experiments"} -->
-# Nightly 2026-11-23
+<!-- source_commit: 0e4955ef837367ddf7856a168d44dd1a36a58a52; config_hash: b95922d2; config: {"kind":"experiments"} -->
+# Nightly 2026-11-24
 
-1000 seeds × 4 policies × 5 h; E8/E9 at ten seeds; 501 s.
+1000 seeds × 4 policies × 5 h; E8/E9 at ten seeds; 623 s.
 
 | policy | total mags mean | p5 | p50 | p95 | lost mean | p95 | interior never |
 |---|---|---|---|---|---|---|---|
